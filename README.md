@@ -2,6 +2,10 @@
 
 A web application that helps users track their pizza order status and admin to update the order status in real time.
 
+
+https://github.com/user-attachments/assets/613cd7ce-b724-4c41-83bc-38702a917d0a
+
+
 ---
 
 ## ✨ Features
